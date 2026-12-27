@@ -7,6 +7,7 @@
 </head>
 <body>
     <?php 
+<<<<<<< HEAD
         require_once 'class.php';  //include = require_once បញ្ជូល
 
         /*$person = new Person ("Alice",30);
@@ -27,6 +28,9 @@
         $person = new Person("Bob",25);
         echo "<h1>".$person->displayInfo()."</h1>";
 
+=======
+    echo "Hello World";
+>>>>>>> d64c1cf0c16d5c7f5ea4b2f3f9b3efe881fdbe17
     ?>
 </body>
 </html>
